@@ -1,4 +1,4 @@
-RAG-AI-Agent-Application
+# RAG-AI-Agent-Application
 
 A practical Retrieval-Augmented Generation (RAG) AI application that retrieves relevant information from a knowledge base and uses an LLM to generate context-aware responses.
 
@@ -8,7 +8,7 @@ User Query → Embedding → Semantic Search → Relevant Context → Prompt Eng
 
 ---
 
-🚀 Project Overview
+## 🚀 Project Overview
 
 Large Language Models can generate useful responses, but they may not have access to private or domain-specific information.
 
@@ -28,7 +28,7 @@ This reduces irrelevant responses and allows the application to answer questions
 
 ---
 
-🎯 Problem Statement
+## 🎯 Problem Statement
 
 Traditional LLM applications depend mainly on the knowledge stored inside the model.
 
@@ -43,8 +43,8 @@ The goal of this project is to build a lightweight RAG backend that can retrieve
 
 ---
 
-🧠 RAG Architecture
-
+## 🧠 RAG Architecture
+```
                 User
                  │
                  ▼
@@ -76,10 +76,10 @@ The goal of this project is to build a lightweight RAG backend that can retrieve
                  │
                  ▼
        Context-Aware Response
-
+```
 ---
 
-🔑 Key Features
+## 🔑 Key Features
 
 - Retrieval-Augmented Generation (RAG)
 - Semantic search using embeddings
@@ -93,9 +93,10 @@ The goal of this project is to build a lightweight RAG backend that can retrieve
 
 ---
 
-🛠️ Technology Stack
+## 🛠️ Technology Stack
 
 Technology| Purpose
+--- | ---
 Python| Core programming language
 FastAPI| Backend REST API
 Embeddings| Convert text into vector representations
@@ -107,8 +108,8 @@ Git/GitHub| Version control
 
 ---
 
-📁 Project Structure
-
+## 📁 Project Structure
+```
 RAG-AI-Agent-Application/
 │
 ├── knowledge/
@@ -119,7 +120,7 @@ RAG-AI-Agent-Application/
 ├── .env.example
 ├── .gitignore
 └── README.md
-
+```
 File Description
 
 "main.py"
@@ -210,33 +211,40 @@ You can use Swagger UI to test the API without requiring a separate frontend.
 
 ---
 
-📦 Installation
+## 📦 Installation
 
 1. Clone the repository
 
-git clone https://github.com/Shyam-M/RAG-AI-Agent-Application.git
+```bash
+git clone https://github.com/Shyam-Master/RAG-AI-Agent-Application.git
 cd RAG-AI-Agent-Application
+```
 
-2. Create a virtual environment
+The repository currently distributes the application as `rag_ai_agent_application.zip`. Extract it and check its layout before continuing. These setup commands are from the existing README and have not been tested.
+
+### Create a virtual environment
 
 Windows:
 
+```cmd
 python -m venv .venv
-
-Activate it:
-
 .venv\Scripts\activate
+```
 
 Linux/macOS:
 
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
+```
 
-3. Install dependencies
+### Install dependencies
 
+```bash
 pip install -r requirements.txt
+```
 
-4. Configure environment variables
+### Configure environment variables
 
 Create a ".env" file based on ".env.example".
 
@@ -244,9 +252,9 @@ Add the required LLM/API configuration.
 
 Do not commit your ".env" file or API keys to GitHub.
 
-5. Run the application
+### Run the application
 
-uvicorn main:app --reload
+`uvicorn main:app --reload`
 
 ---
 
